@@ -9,7 +9,7 @@
   python3 svg2png.py <目录> --width 2048           # 自定义宽度
 
 依赖：resvg-py（纯 wheel，无系统依赖）
-  /Users/gengyue/.workbuddy/binaries/python/envs/default/bin/pip install resvg-py
+  pip install resvg-py
 
 注意：
   - 自动注入白底（公众号编辑器会把透明底渲染成黑底）
